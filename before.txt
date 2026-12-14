@@ -1,0 +1,5 @@
+PROBE closed {"field":{"x":525,"y":748,"width":820,"height":116},"track":{"x":525,"y":706,"width":121.390625,"height":32},"side":null,"scroll":[380,1490,"clamp(16px, 100% - 880px, 60px)"],"overlap":0,"reachable":true}
+PROBE open {"field":{"x":525,"y":748,"width":820,"height":116},"track":{"x":525,"y":706,"width":121.390625,"height":32},"side":{"x":1107,"y":0,"width":443,"height":880},"scroll":[380,1047,"calc(503px)"],"overlap":238,"reachable":false}
+PROBE dragged {"field":{"x":525,"y":748,"width":820,"height":116},"track":{"x":525,"y":706,"width":121.390625,"height":32},"side":{"x":1006,"y":0,"width":544,"height":880},"scroll":[380,946,"calc(604px)"],"overlap":339,"reachable":false}
+PROBE resized {"field":{"x":440,"y":748,"width":820,"height":116},"track":{"x":440,"y":706,"width":121.390625,"height":32},"side":{"x":836,"y":0,"width":544,"height":880},"scroll":[380,776,"calc(604px)"],"overlap":424,"reachable":false}
+PROBE restored {"field":{"x":525,"y":748,"width":820,"height":116},"track":{"x":525,"y":706,"width":121.390625,"height":32},"side":null,"scroll":[380,1490,"clamp(16px, 100% - 880px, 60px)"],"overlap":0,"reachable":true}
